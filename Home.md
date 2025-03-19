@@ -1,4 +1,4 @@
-# 🚀 Vitalii Crypto Dashboard  
+# 🚀Crypto Dashboard  
 
 A sleek and interactive cryptocurrency dashboard built with **React**, providing real-time Bitcoin price updates, yearly price predictions, Fear & Greed Index insights, and the latest Bitcoin news.  
 
